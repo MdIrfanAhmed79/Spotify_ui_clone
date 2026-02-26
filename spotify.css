@@ -1,0 +1,318 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: SpotifyMixUI,CircularSp,Helvetica,Arial,sans-serif;
+
+}
+nav{
+    /* border: 2px solid; */
+    height: 75px;
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+nav div{
+    /* border: 2px solid red; */
+    height: 60px;
+    width: 22%;
+    display: flex;
+    align-items: center;
+    justify-items: flex-end;
+}
+nav svg{
+    height: 35px;
+    float: right;
+    fill: white;
+    /* border: 2px solid; */
+}
+nav div+div{
+    display: flex;
+    justify-content: flex-start;
+    width: 52%;
+}
+nav ol{
+    /* border: 2px solid green; */
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    width: 80%;
+    font-size: 15px;
+    align-items: center;
+    height: inherit;
+    font-weight: 600;
+    font-family: SpotifyMixUI,CircularSp,Helvetica,Arial,sans-serif;
+    
+}
+nav ol>li:hover{
+    color: #1ed760;
+    cursor: pointer;
+}
+main{
+    /* border: 2px solid; */
+    height: 525px;
+    background: url(./Assests/desktop-hero.jpeg) center 40%/100% no-repeat;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+
+}
+main div{
+    /* border: 2px solid; */
+    height: 300px;
+    width: 42%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+   
+}
+main h1{
+    font-size: 62px;
+    letter-spacing: -2px;
+}
+main button{
+    height: 50px;
+    width: 25%;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: 600;
+    background-color: white;
+    border: none;
+}
+#sec1{
+    /* border: 2px solid red; */
+    height: 600px;
+}
+#sec1 h1{
+    text-align: center;
+    font-size: 40px;
+}
+#sec1 aside{
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+
+}
+
+#sec1 div{
+    width: 18%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+#sec1 p{
+    /* border: 2px solid; */
+    width: 85%;
+    line-height: 25px;
+
+}
+#sec1 img{
+    height: 150px;
+}
+#sec2{
+    /* border: 2px solid; */
+    height: 450px;
+    background-color: #1ed760;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#sec2 aside{
+   /* border: 2px solid; */
+   height: 450px;
+   background-image: url(./Assests/mobile_benefit.png);
+   background-position: bottom center;
+   background-repeat: no-repeat;
+   padding: 70px;
+   background-size: 80%;
+}
+#sec2 h1{
+    text-align: center;
+    font-size: 48px;
+    letter-spacing: -2px;
+    padding-top: 10px;
+}
+#sec3{
+    /* border: 2px solid orange; */
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+#sec3 h1{
+    text-align: center;
+    font-size: 40px;
+}
+#sec3 aside{
+    /* border: 2px solid violet; */
+    width: 70%;
+}
+#sec3 summary{
+    height: 80px;
+    /* border: 2px solid; */
+    display: flex;
+    align-items: center;
+    text-indent: 20px;
+    font-weight: 700;
+    font-size: 18px;
+    list-style: none;
+    border-bottom: 0.5px solid lightgray;
+
+}
+#sec3 summary:hover{
+    cursor: pointer;
+    background-color: lightgray;
+}
+#sec3 p{
+    padding-left: 20px;
+}
+#sec3 article{
+    /* border: 2px solid red; */
+    width: 60%;
+    display: flex;
+    justify-content: space-between;
+
+}
+#sec3 article:hover{
+    text-decoration: underline;
+}
+#sec3 article+article:hover{
+    text-decoration: none;
+}
+#sec3 article+article{
+    width: 45%;
+    display: flex;
+    justify-content: end;
+}
+#sec4{
+    /* border: 2px solid; */
+    height: 450px;
+    background: url(./Assests/tablet-closing.jpeg) center 35% / cover;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+   
+    
+}
+#sec4 div{
+    /* border: 2px solid green; */
+    height: 240px;
+    width: 42%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+#sec4 h1{
+    font-size: 62px;
+    letter-spacing: -2px;
+}
+#sec4 button{
+    height: 50px;
+    width: 25%;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: 600;
+    background-color: white;
+    border: none;
+    
+}
+#sec4 button:hover{
+    cursor: pointer;
+    
+}
+
+
+
+
+footer{
+    border: 2px solid;
+    height: 550px;
+    display: flex;
+    flex-direction: column;
+    justify-content:space-around;
+    align-items: center;
+    background-color: black;
+    color: white;
+
+}
+footer aside{
+    /* border: 2px solid blue; */
+    width: 75%;
+    display: flex;
+    justify-content: space-between;
+    height: 300px;
+}
+footer ol{
+    list-style: none;
+}
+footer svg{
+    height: 30px;
+    fill: white;
+}
+footer article{
+    /* border: 2px solid green; */
+    height: 20px;
+    width: 75%;
+
+}
+
+footer ol>li{
+    line-height: 40px;
+    font-size: 15px;
+}
+footer ol>li+li:hover{
+    cursor: pointer;
+    color: #1ed760;
+}
+footer ol>li:first-child{
+    color: gray;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+footer aside div:last-child{
+    /* border: 2px solid yellow; */
+    display: flex;
+    width: 220px;
+    gap: 30px;
+
+}
+footer section{
+    /* border: 2px solid; */
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(173,172,172,0.285);
+
+}
+footer i{
+    font-size: 23px;
+}
+#a1 ol{
+    /* border: 2px solid; */
+    display: flex;
+    gap: 30px;
+    color: gray;
+
+}
+#a1 ol>li{
+    font-size: 12px;
+  
+}
+
